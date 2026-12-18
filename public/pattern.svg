@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100">
+  <path fill="#483aea" d="M0 0h800v100H0z"/>
+  <path fill="#ffca42" d="M0 100A100 100 0 0 1 100 0v100z"/>
+  <path fill="#ff775e" d="M100 0h100v100H100z"/>
+  <g fill="#281b50">
+    <circle cx="150" cy="25" r="25"/><circle cx="150" cy="75" r="25"/>
+    <circle cx="125" cy="50" r="25"/><circle cx="175" cy="50" r="25"/>
+  </g>
+  <circle cx="150" cy="50" r="13" fill="#ffca42"/>
+  <path fill="#86e6bb" d="M200 0h100v100h-100z"/>
+  <path fill="#483aea" d="M200 0h50v50h-50zm50 50h50v50h-50z"/>
+  <path fill="#ffc1dc" d="M300 0h100v100H300z"/>
+  <path fill="#ff573f" d="M300 100V50a50 50 0 0 1 100 0v50h-25V50a25 25 0 0 0-50 0v50z"/>
+  <path fill="#281b50" d="M400 0h100v100H400z"/>
+  <path fill="#ffca42" d="M450 0q0 50 50 50-50 0-50 50 0-50-50-50 50 0 50-50"/>
+  <path fill="#86e6bb" d="M500 0h100a100 100 0 0 1-100 100z"/>
+  <path fill="#ff775e" d="M600 0h100v100H600z"/>
+  <path fill="#ffca42" d="M600 0h50v100h-50l50-50zm50 0h50v100h-50l50-50z"/>
+  <circle cx="750" cy="50" r="50" fill="#ffc1dc"/>
+  <circle cx="750" cy="50" r="23" fill="#483aea"/>
+</svg>
